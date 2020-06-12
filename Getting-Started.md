@@ -8,6 +8,47 @@ git clone https://github.com/Say-Their-Name/api.git
 cd api
 ```
 
+For this to work, you will need:
+
+php7.2 or higher
+mysql
+composer 
+
+on your system. 
+
+#
+```
+cd into project root and run the following:
+
+// Create your environment file
+cp .env.example .env
+
+// install PHP dependancies
+composer install
+
+// create an encryption key
+php artisan migrate
+
+// create a database file
+touch database/database.sqlite
+
+// make sure the database driver is set to sqlite in the .env file
+open .env and change 
+
+DB_CONNECTION=mysql
+
+to
+
+DB_CONNECTION=sqlite
+
+// run migrations to set up database and include dummy data
+php artisan migrate:fresh --seed
+
+// Run the local server 
+php artisan serve
+
+```
+
 ## Setup with Docker
 This is the recommended setup,as it prevents many PHP or dependency issues 
 (compatibility, missing PHP extension...).

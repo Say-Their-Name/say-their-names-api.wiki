@@ -2,7 +2,7 @@
 
 [https://saytheirnames.dev](https://saytheirnames.dev)
 
-## Get the code
+# Get the code
 ```
 git clone https://github.com/Say-Their-Name/api.git
 cd api
@@ -16,7 +16,10 @@ For this to work, you will need:
 
 on your system. 
 
-#
+# Overall setup
+
+Do not do this directly. See **Setup with Docker** below.
+
 ```
 cd into project root and run the following:
 
@@ -57,6 +60,7 @@ This is the recommended setup,as it prevents many PHP or dependency issues
 * [Docker](https://docs.docker.com/get-docker/)  
 * [Docker Compose](https://docs.docker.com/compose/install/)  
 * [Taskfile](https://taskfile.dev/#/installation) *(optional,but much recommended)*
+* on macOS, `iproute2mac` (`brew install iproute2mac`)
 
 ### Initial setup,with Taskfile *(recommended)*
 ```
@@ -88,7 +92,7 @@ Login using the user/password from the .env.example (should be `stn`/`stn`)
 
 
 ---
-[Other ways to setup are available here](docs/install_alternatives.md)
+If Docker setup isn't possible, [other ways to setup are available here](../blob/master/docs/install_alternatives.md)
 
 ## Endpoints Available
 

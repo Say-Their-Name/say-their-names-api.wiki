@@ -10,9 +10,9 @@ cd api
 
 For this to work, you will need:
 
-php7.2 or higher
-mysql
-composer 
+- php7.2 or higher
+- mysql
+- composer 
 
 on your system. 
 
@@ -33,7 +33,7 @@ php artisan migrate
 touch database/database.sqlite
 
 // make sure the database driver is set to sqlite in the .env file
-open .env and change 
+open .env and change:
 
 DB_CONNECTION=mysql
 
